@@ -73,7 +73,7 @@ v3 DP report: dp2(value)=224 dp109(value)=723 dp3(value)=64 dp4(value)=402 ... d
 
 ## Status
 
-Hardware and protocols mapped; firmware work starts once an ST-Link arrives.
+Hardware and protocols mapped; firmware work starts as soon as I dig out an ST-Link.
 
 The manufacturer's firmware and graphics dumps are not included.
 
